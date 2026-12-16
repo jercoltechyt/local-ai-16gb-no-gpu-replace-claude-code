@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+chrome_demo_profile/
+*.gguf
+*.log
+.env
+.env.*

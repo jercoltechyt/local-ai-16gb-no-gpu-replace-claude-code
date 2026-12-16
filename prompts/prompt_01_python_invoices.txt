@@ -1,0 +1,1 @@
+Write a short self-contained Python script with a function sum_paid_invoices(invoices) that sums the "amount" of entries where status == "paid", safely skipping invalid or negative entries, plus a 5-item test list and a print statement showing the total. Output only valid Python code, no explanation.

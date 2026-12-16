@@ -1,0 +1,1 @@
+Now write one self-contained HTML file (under 45 lines, dark mode #0B0C10, electric blue #0052FF accents, zero external libraries): a mini Paid Invoice Calculator with 4 preloaded invoices (paid/unpaid), an input form to add one invoice (amount + status), and a live Paid Total counter. Output only valid HTML code, no explanation.
