@@ -1,5 +1,7 @@
 # Local AI on a 16GB PC (No GPU) — Benchmark Kit & Reality Check
 
+![Video Thumbnail](assets/thumbnail.jpg)
+
 A zero-dependency benchmark kit to test offline local LLMs (`llama.cpp` v1.1.1) on an everyday **16GB RAM laptop with no dedicated GPU** — and measure honestly where an 8B CPU model shines vs. where it hits a wall compared to cloud coding agents like **Claude Code**.
 
 ---
